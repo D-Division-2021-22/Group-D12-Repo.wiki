@@ -50,4 +50,4 @@ __Problem Definition 1.2: The gem sorting machine shlould be automatic and porta
 |6|Should not hold any moisture content
 
 
-__Problem Definition 1.2: The gem sorting machine shlould be automatic and portable. Should not occupy much space and be user friendly.It should not occupy more than 2 cubic ft of space and should be light weight ie, less than 4 kgs. Should be able to work for long ie, minimum of 6 hours. Should be ready within 60 days time period.After sensing the gem it Shlould give a count whenever a gems falls into the container and when the container is full there should be an indication.__
+__Problem Definition 1.3: The gem sorting machine shlould be automatic and portable. Should not occupy much space and be user friendly.It should not occupy more than 2 cubic ft of space and should be light weight ie, less than 4 kgs. Should be able to work for long ie, minimum of 6 hours. Should be ready within 60 days time period.After sensing the gem it Shlould give a count whenever a gems falls into the container and when the container is full there should be an indication.__
