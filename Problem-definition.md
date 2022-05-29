@@ -15,7 +15,7 @@
 ## Basic survey and reqirements
 |SI no.|Observation |Requirements|
 |------|------------|------------|
-|1|Cost of the machine |It should be done in minimum budget around 4000|
+|1|Cost of the machine |It should be done in minimum budget around 3500|
 |2|Weight of machine|4kg it should be easily transportable|
 |3|Machine duration|The machine should work fine for atleast 6 hours|
 |4|Material used|Material used should be light weight|
@@ -25,6 +25,9 @@
 |1| The machine should be automatic
 |2| Machine should be portable
 |3|User friendly
+|4|Power efficient
+|5|Cost efficient
+|6|Light weight
 
 __Problem Definition 1.1: The gem sorting machine shlould be automatic and portable. Should not occupy much space and be user friendly.__
 
