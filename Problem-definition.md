@@ -20,14 +20,20 @@
 |3|Machine duration|The machine should work fine for atleast 8 to 9 hours
 |4|Material used|Material used should be light weight|
 ## Identifying clients Objective
+|SI NO.|Objectives|
+|------|----------|
 |1| The machine should be automatic
 |2| Machine should be portable
 ## Identifying constraints
+|SI no.|Constraints|
+|------|-----------|
 |1|Size 4 to 5 ft
 |2|Cost of the machine should be within Rs 4000
 |3|Machine should be less than 4kg weight
 |4|Machine should work for atleast 6 hours
 ## Establish Functions
+|SI no.|Functions|
+|------|---------|
 |1|Detect the right colour of the chocolate 
 |2|Indicate that process is completed 
 |3|Sorting process should be correct based on the colour
