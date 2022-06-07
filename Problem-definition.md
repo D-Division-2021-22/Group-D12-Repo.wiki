@@ -12,6 +12,7 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 |6|What should be the weight of the machine|4kg|Constraint|
 |7|Would like to have an indicator after sorting |yes| Function|
 |8|What type of indicator you want, LED or music or buzzer or all three |Buzzer |Function|
+
 ## Basic survey and requirements
 |SI no.| Observation |Requirements|
 |------|------------|------------|
@@ -29,7 +30,9 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 |5|Cost efficient
 |6|Light weight
 
-__Problem Definition 1.1: The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly.__
+## Problem Definition 1.1: 
+
+The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly.
 
 ## Identifying constraints
 |SI no. |Constraints|
@@ -57,4 +60,4 @@ The gem sorting machine should be automatic and portable. Should not occupy much
 
 ## Problem Definition 1.3:
 
- The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long i.e, minimum of 6 hours. Should be ready within 60 days time period. After sensing the gem it Should give a count whenever a gems falls into the container and when the container is full there should be an indication.__
+ The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long i.e, minimum of 6 hours. Should be ready within 60 days time period. After sensing the gem it Should give a count whenever a gems falls into the container and when the container is full there should be an indication.
