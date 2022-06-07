@@ -32,7 +32,7 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 |5|Cost efficient
 |6|Light weight
 
-## Problem Definition 1.1: 
+## Problem Definition 1.1.1: 
 
 The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly.
 
@@ -45,7 +45,7 @@ The gem sorting machine should be automatic and portable. Should not occupy much
 |4|Machine should work for at least 6 hours
 |5|Should be ready within 60 days
 
-## Problem Definition 1.2: 
+## Problem Definition 1.1.2: 
 
 The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long ie, minimum of 6 hours. Should be ready within 60 days time period.
 
@@ -60,6 +60,6 @@ The gem sorting machine should be automatic and portable. Should not occupy much
 |6|Should not hold any moisture content|
 
 
-## Problem Definition 1.3:
+## Problem Definition 1.1.3:
 
  The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long i.e, minimum of 6 hours. Should be ready within 60 days time period. After sensing the gem it Should give a count whenever a gems falls into the container and when the container is full there should be an indication.
