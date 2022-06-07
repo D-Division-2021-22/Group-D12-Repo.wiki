@@ -1,4 +1,4 @@
-## Activity 1
+## 2.1 Establishing Functions
 |SI no.|Function for user perspective |Function from Designer perspective|
 |------|------------------------------|----------------------------------|
 |1|Sorting of gems|storage|
@@ -7,7 +7,7 @@
 |4|putting the gems|semiautomatic|
 |5|Collecting the gems |It should have indicator|
 |6|Machine should have the less waight|it hold the fruits|
-## Activity 2
+## Establishing Means-Morphological Chart
 |SI no.|Subfunctions|Mean 1|Mean 2|Mean 3|
 |------|------------|------|------|------|
 |1|Storage|<img src="https://user-images.githubusercontent.com/105410077/171427534-039cab67-13f1-465e-979b-c50ea453051c.jpg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171430711-b9cba00f-e90b-47de-ba44-2ffdb439a281.jpeg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171431390-d5354f64-fac7-43d5-afbd-73c5a481470f.jpeg" height=100 width=120>|
