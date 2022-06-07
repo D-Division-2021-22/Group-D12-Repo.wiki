@@ -1,7 +1,8 @@
 ## NEED STATEMENT:
 A Chocolate factory has workers to separate the chocolate (gems) based on its color.
 As its difficult to sort it manually by workers of the factory owner needs an automatic color sorting machine to make it easier.
-# Question and Answers
+
+## 1.1 Question and Answers
 |SI no.|Question|Answer|Objective/function/Constraint|
 |------|-------|------|----------------------------|
 |1|Is the machine automatic or manual |The machine is automatic |Objective|
@@ -13,14 +14,15 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 |7|Would like to have an indicator after sorting |yes| Function|
 |8|What type of indicator you want, LED or music or buzzer or all three |Buzzer |Function|
 
-## Basic survey and requirements
+## 1.2 Basic survey and requirements
 |SI no.| Observation |Requirements|
 |------|------------|------------|
 |1|Cost of the machine |It should be done in minimum budget around 3500|
 |2|Weight of machine|4kg it should be easily transportable|
 |3|Machine duration |The machine should work fine for at least 6 hours|
 |4|Material used |Material used should be light weight|
-## Identifying clients Objective
+
+## 1.3 Identifying clients Objective
 |SI NO.| Objectives|
 |------|----------|
 |1| The machine should be automatic
@@ -34,7 +36,7 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 
 The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly.
 
-## Identifying constraints
+## 1.4 Identifying constraints
 |SI no. |Constraints|
 |------|-----------|
 |1|Size 2 cubic feet
@@ -47,7 +49,7 @@ The gem sorting machine should be automatic and portable. Should not occupy much
 
 The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long ie, minimum of 6 hours. Should be ready within 60 days time period.
 
-## Establish Functions
+## 1.5 Establish Functions
 |SI no.|Functions|
 |------|---------|
 |1|Detect the right color of the chocolate| 
