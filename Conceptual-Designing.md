@@ -1,4 +1,7 @@
 ## 2.1 Establishing Functions
+
+               Table 1:List Of All Identified Functions
+
 |SI no.|Function for user perspective |Function from Designer perspective|
 |------|------------------------------|----------------------------------|
 |1|Sorting of gems|storage|
