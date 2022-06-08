@@ -8,7 +8,7 @@
 |User fariendlly|7|
 |Space|4|
 ## PUGH Chart 
-# Task:2 Write Pugh chart for the Four aletrenative design shown in figures|
+# Task:2 Write Pugh chart for the Four alternative design shown in figures|
 |Design objective|weight|Design 1|Design 2|Design 3|
 |----------------|------|--------|--------|--------|
 |Safety|      8         |        |        |        |
