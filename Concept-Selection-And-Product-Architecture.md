@@ -5,7 +5,7 @@
 |Cost|5|
 |Safety|8|
 |Automatic|9|
-|User fariendlly|7|
+|User friendly|7|
 |Space|4|
 ## PUGH Chart 
 # Task:2 Write Pugh chart for the Four alternative design shown in figures|
