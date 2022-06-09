@@ -1,3 +1,6 @@
+## Functional Clustering
+|<img src="https://user-images.githubusercontent.com/105409894/172759980-3e0b2fb4-c578-436b-aae0-c732b86fc0e3.jpeg">|
+
 ## Objective
 ## Task : 1 Assign weight of the objectives.
 |Objectives|weight|
@@ -19,3 +22,32 @@
 |Score(+)||21|0|16|
 |Score(-)||16|0|17|
 |Total||5|0|-1|
+
+## Subsystems list
+|SI. no|Subsystems|
+|------|----------|
+|1|Dispensing unit|
+|2|sensing and sorting unit|
+|3|Indication unit|
+
+## Interaction details
+
+|Storing|Sorting|Indication|
+|-------|-------|----------|
+|Material interaction|yes|yes|
+|Data interaction|yes|yes|
+|spatial interaction|no|no|
+
+|Soring|Storing|Indication|
+|------|-------|----------|
+|Material interaction|yes|yes|
+|Data interaction|no|yes|
+|spatial interaction|no|no|
+
+|Indication|Storing|Sorting|
+|----------|-------|-------|
+|Material interaction|no|yes|
+|Data interaction|yes|no|
+|spatial interaction|no|no|
+
+
