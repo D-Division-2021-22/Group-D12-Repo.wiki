@@ -22,6 +22,10 @@
 
 <img src="https://user-images.githubusercontent.com/105410077/172407883-246d8a7a-153c-455d-bb51-d0ee81991b43.jpeg" height=400 width=700>
 
+## Functional Clustering
+![WhatsApp Image 2022-06-09 at 9 12 50 AM](https://user-images.githubusercontent.com/105409894/172759980-3e0b2fb4-c578-436b-aae0-c732b86fc0e3.jpeg)
+
+
 ## Concept Generation
 
 ## Design Ideas:
