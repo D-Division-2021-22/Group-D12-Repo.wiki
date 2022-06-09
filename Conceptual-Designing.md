@@ -21,12 +21,13 @@
 ## Activity-3 Function Tree
 
 <img src="https://user-images.githubusercontent.com/105410077/172407883-246d8a7a-153c-455d-bb51-d0ee81991b43.jpeg" height=400 width=700>
+
 ##Concept Generation
 
 ##Design Ideas:
 |Name|Design|
 |----|------|
-|Anusha|
-|Sumit|
-|srushti|
+|Anusha|![WhatsApp Image 2022-06-09 at 8 46 24 AM](https://user-images.githubusercontent.com/105409894/172756972-51461e59-80a7-4139-8151-c2615498a5da.jpeg)|
+|Sumit|![WhatsApp Image 2022-06-09 at 8 46 25 AM](https://user-images.githubusercontent.com/105409894/172756878-9f46f6ed-a3de-482e-ab02-03cd06b2a186.jpeg)|
+|srushti|![WhatsApp Image 2022-06-09 at 8 46 26 AM](https://user-images.githubusercontent.com/105409894/172756800-bb45daae-3282-4ef7-b810-6e7ddaa42fb9.jpeg)|
 
