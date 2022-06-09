@@ -22,9 +22,9 @@
 
 <img src="https://user-images.githubusercontent.com/105410077/172407883-246d8a7a-153c-455d-bb51-d0ee81991b43.jpeg" height=400 width=700>
 
-##Concept Generation
+## Concept Generation
 
-##Design Ideas:
+## Design Ideas:
 |Name|Design|
 |----|------|
 |Anusha|![WhatsApp Image 2022-06-09 at 8 46 24 AM](https://user-images.githubusercontent.com/105409894/172756972-51461e59-80a7-4139-8151-c2615498a5da.jpeg)|
