@@ -9,7 +9,7 @@
 |3|Number of gems should be displayed|It should pass to the respective container based on colour|
 |4|putting the gems|semiautomatic|
 |5|Collecting the gems |It should have indicator|
-|6|Machine should have the less waight|it hold the fruits|
+|6|Machine should have the less weight|it hold the fruits|
 ## Establishing Means-Morphological Chart
 |SI no.|Subfunctions|Mean 1|Mean 2|Mean 3|
 |------|------------|------|------|------|
