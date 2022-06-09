@@ -21,7 +21,7 @@
 |Cost|5|+|Datum|+|        
 |Score(+)||21|0|16|
 |Score(-)||16|0|17|
-|Total||5|0|-1|
+|Total|33|5|0|-1|
 
 ## Subsystems list
 |SI. no|Subsystems|
