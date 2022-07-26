@@ -4,7 +4,7 @@
 
 |SI no.|Function for user perspective |Function from Designer perspective|
 |------|------------------------------|----------------------------------|
-|1|Sorting of gems|storage|
+|1|Sorting of gems|Storage|
 |2|Sense the gems based on its colour|Take the gems from the storage to sensing area|
 |3|Number of gems should be displayed|It should pass to the respective container based on colour|
 |4|putting the gems|semiautomatic|
