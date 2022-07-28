@@ -20,8 +20,8 @@
 |User friendlly|7|+|+|Datum|
 |Cost|5|+|-|Datum|        
 |Score(+)|16|16|32|0|
-|Score(-)|17|17|27|0|
-|Total|33|-1||0|
+|Score(-)|17|17|5|0|
+|Total|33|-1|27|0|
 
 ## Subsystems list
 |SI. no|Subsystems|
