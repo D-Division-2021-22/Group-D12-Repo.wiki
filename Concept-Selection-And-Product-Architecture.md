@@ -16,9 +16,9 @@
 |----------------|------|-----|------|-------|
 |Safety|8|-|+|Datum|
 |space|4|+|++|Datum|
-|Automatic|9|-|-|Datum|
-|User friendlly|7|+|-|Datum|
-|Cost|5|+|+|Datum|        
+|Automatic|9|-|+|Datum|
+|User friendlly|7|+|+|Datum|
+|Cost|5|+|-|Datum|        
 |Score(+)|16|16|21|0|
 |Score(-)|17|17|16|0|
 |Total|33|-1|5|0|
