@@ -2,16 +2,16 @@
 
                Table 1:List Of All Identified Functions
 
-|SI no.|Function for user perspective |Function from Designer perspective|
+|SI no.| Function for user perspective |Function from Designer perspective|
 |------|------------------------------|----------------------------------|
-|1|Sorting of gems|Storage|
-|2|Sense the gems based on its colour|Take the gems from the storage to sensing area|
-|3|Number of gems should be displayed|It should pass to the respective container based on colour|
-|4|putting the gems|semiautomatic|
+|1|Sorting of gems| Storage|
+|2|Sense the gems based on its colour| Take the gems from the storage to sensing area|
+|3|Number of gems should be displayed| It should pass to the respective container based on colour|
+|4|Putting the gems| Semiautomatic|
 |5|Collecting the gems |It should have indicator|
-|6|Machine should have the less weight|it hold the Gems|
+|6|Machine should have the less weight| It hold the Gems|
 ## Establishing Means-Morphological Chart
-|SI no.|Subfunctions|Mean 1|Mean 2|Mean 3|
+|SI no.| Subfunctions| Mean 1|Mean 2|Mean 3|
 |------|------------|------|------|------|
 |1|Storage|<img src="https://user-images.githubusercontent.com/105410077/171427534-039cab67-13f1-465e-979b-c50ea453051c.jpg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171430711-b9cba00f-e90b-47de-ba44-2ffdb439a281.jpeg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171431390-d5354f64-fac7-43d5-afbd-73c5a481470f.jpeg" height=100 width=120>|
 |2|Indication|<img src="https://user-images.githubusercontent.com/105410077/171431855-210bc4d5-8fa4-4dfd-b53f-242ba8cc639e.jpeg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171432158-76dbd449-6593-41c7-b9cb-cfa129262051.jpeg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171432715-48bbe077-515f-442f-9f93-9f2ae67e43bb.jpeg" height=100 width=120>|
