@@ -1,4 +1,4 @@
-# 3D MODEL
+# 3D MODEL OF GEM SORTING MACHINE
 
 ## Isometric view:
 ![isometric](https://user-images.githubusercontent.com/105409894/182112610-5f28e4a5-4a03-40c7-81fd-f4fa8f05bd30.png)
