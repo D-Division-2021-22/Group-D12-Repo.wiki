@@ -10,15 +10,22 @@
   
   T = F*l*factor of safety
     = 912.62*6*8
-    =43805.76
+    =43805.76 Nm
     
 # Adapter selection:
-  Servo motor :|5v|350mA|1500mA|
-  Servo motor 5G 90 : |5v|250mA|360mA|
-  Ardiuno :|uno
-  Color sensor : |TCS230|
+|Motor|power calulation|voltage|current|
+|-----|----------------|-------|-------|
+ |Servo motor|5v|350mA|1500mA|
+ |Servo motor sG 90|5v|250mA|360mA|
+   
+  Aurdiono UNO
+
+  Color sensor  TCS230
+
   voltage required of adaptor = 5v
+
   current required = 2060ma
+
                    =FOS=1.5
                    =2060*1.5
                    =3060mA
