@@ -12,3 +12,13 @@
     = 912.62*6*8
     =43805.76
     
+# Adapter selection:
+  Servo motor :|5v|350mA|1500mA|
+  Servo motor 5G 90 : |5v|250mA|360mA|
+  Ardiuno :|
+  Color sensor : |
+  voltage required of adaptor = 5v
+  current required = 2060ma
+                   =FOS=1.5
+                   =2060*1.5
+                   =3060mA
