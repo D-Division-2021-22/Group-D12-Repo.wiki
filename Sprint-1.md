@@ -15,8 +15,8 @@
 # Adapter selection:
   Servo motor :|5v|350mA|1500mA|
   Servo motor 5G 90 : |5v|250mA|360mA|
-  Ardiuno :|
-  Color sensor : |
+  Ardiuno :|uno
+  Color sensor : |TCS230|
   voltage required of adaptor = 5v
   current required = 2060ma
                    =FOS=1.5
