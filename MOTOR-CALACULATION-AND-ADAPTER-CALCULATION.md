@@ -35,7 +35,7 @@
 # factor of safety:
            =0.4511*1.2
            =0.541
-## Adapter selection ## Adapter selcation:
+ ## Adapter selcation:
   |Motor|Voltage|Current|Stall current|
   |-----|-------|-------|-------------|
   |Servo motor|
