@@ -16,15 +16,7 @@
 ## Slider calculation :
        matrial used =density of arcylic material=1.19g/cm
 # Volume of slider=l *b*h
-## Adapter selcation:
-  |Motor|Voltage|Current|Stall current|
-  |-----|-------|-------|-------------|
-  |Servo motor|
-  |Servo motor|
-  |Ardino|
-  |Colour sensor|
-  
-                   =17.5*6*0.2
+                  =17.5*6*0.2
                    =21cm^3
 # Mass of slider = volume of slider *density of arcylic 
                   = 21*1.19
@@ -43,3 +35,12 @@
 # factor of safety:
            =0.4511*1.2
            =0.541
+## Adapter selection ## Adapter selcation:
+  |Motor|Voltage|Current|Stall current|
+  |-----|-------|-------|-------------|
+  |Servo motor|
+  |Servo motor|
+  |Ardino|
+  |Colour sensor|
+  
+ 
