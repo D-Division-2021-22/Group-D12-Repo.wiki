@@ -53,4 +53,4 @@ for motor: 71.50*8=572 gmcm
                     2.25 A
 
 
-## As there is NO availability of 5V ,2.25 Amps adapter , we will be using 5V ,2.25 Amps adapter
+## As there is NO availability of 5V ,2.25 Amps adapter , we will be using 5V ,2.5 Amps adapter
