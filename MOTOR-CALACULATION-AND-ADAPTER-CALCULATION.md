@@ -38,9 +38,10 @@
  ## Adapter selcation:
   |Motor|Voltage|Current|Stall current|
   |-----|-------|-------|-------------|
-  |Servo motor|
-  |Servo motor|
-  |Ardino|
-  |Colour sensor|
+  |Servo motor|5|250|360|
+  |Servo motor|5|250|360|
+  |Ardino|5|100|100|
+  |Colour sensor|5|100|
   
- 
+# Voltage requiredof adaptor=5V
+# Current required = 
