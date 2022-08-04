@@ -51,3 +51,6 @@ for motor: 71.50*8=572 gmcm
 # Voltage required for adaptor=5V
 # Current required = 1500 mA*1.5
                     2.25 A
+
+
+## As there is availability of 2.25 Amps 5V adapter , we will be using 2.5 Amps 5V adapter
