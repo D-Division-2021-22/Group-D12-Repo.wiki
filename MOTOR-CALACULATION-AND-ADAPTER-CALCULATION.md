@@ -1,12 +1,13 @@
 # Density of arcylic material=1.19g/cm
-# volume of games specing =volume of sector -volume of cylinder
-                           =(2/3 * 3.14 * r^2 * h)- (3.14 *r^2*h)
-                           =10.46-6.35
-                           =4.11
-# Mass of the gems placing device =4.11*1.18
-                                  =4.88 grams
-# Total mass = 4.88+7.9
-             =12.78 grams
+# volume of gems spacing =volume of sector -volume of cylinder
+                           =(theta/360 *pi* r^2 )* h)- (3.14 *r^2*h)
+                           =3.92-1.41
+                           =2.51
+
+# Mass of the gems placing device =2.51*1.19
+                                  =2.98 grams
+# Total mass = 2.98+7.9
+             =10.88 grams
 # Force=m=12.78 g = 0.01278kg
 # Torque = f *r
           =0.01278*5
