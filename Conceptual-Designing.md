@@ -29,7 +29,6 @@
 |----|------|
 |Anusha|![WhatsApp Image 2022-06-09 at 8 46 24 AM](https://user-images.githubusercontent.com/105409894/172756972-51461e59-80a7-4139-8151-c2615498a5da.jpeg)|
 |Sumit|![WhatsApp Image 2022-06-09 at 8 46 25 AM](https://user-images.githubusercontent.com/105409894/172756878-9f46f6ed-a3de-482e-ab02-03cd06b2a186.jpeg)|
-|srushti|
-![WhatsApp Image 2022-08-21 at 1 21 02 PM](https://user-images.githubusercontent.com/105446551/186074111-00491f5b-bb52-4f8c-ba8d-2a5ad04078f9.jpeg)
+|srushti|![WhatsApp Image 2022-08-21 at 1 21 02 PM](https://user-images.githubusercontent.com/105446551/186074111-00491f5b-bb52-4f8c-ba8d-2a5ad04078f9.jpeg)
 
 
