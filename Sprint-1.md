@@ -1,6 +1,6 @@
 ## Virtual implementation
 
-### 3D model
+### 3D model using solid works application:
 
 RIGHT VIEW:
 
