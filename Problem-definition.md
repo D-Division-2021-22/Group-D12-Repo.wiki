@@ -5,14 +5,14 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 ## 1.1 Question and Answers
 |SI no.|Question|Answer|Objective/function/Constraint|
 |------|-------|------|----------------------------|
-|1|Is the machine automatic or manual |The machine is automatic |Objective|
+|1|Is the machine semi-automatic or manual |The machine is semi-automatic |Objective|
 |2|Whether the should be fixed or portable |The machine should be portable |Objective|
 |3|What should be the cost of the machine|3500|Constraint|
 |4|Is this machine user friendly |Yes| Objective|
 |5|What should be the size of the machine|2 cubic feet |Constraint|
 |6|What should be the weight of the machine|4kg|Constraint|
 |7|Would like to have an indicator after sorting |yes| Function|
-|8|What type of indicator you want, LED or music or buzzer or all three |Buzzer |Function|
+|8|What type of indicator you want, LED or music or buzzer or all three |LCD |Function|
 
 ## 1.2 Basic survey and requirements
 |SI no.| Observation |Requirements|
@@ -25,7 +25,7 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 ## 1.3 Identifying clients Objective
 |SI NO.| Objectives|
 |------|----------|
-|1| The machine should be automatic
+|1| The machine should be semi-automatic
 |2| Machine should be portable
 |3|User friendly
 |4|Power efficient
@@ -34,7 +34,7 @@ As its difficult to sort it manually by workers of the factory owner needs an au
 
 ## Problem Definition 1.1.1: 
 
-The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly.
+The gem sorting machine should be semi-automatic and portable. Should not occupy much space and be user friendly.
 
 ## 1.4 Identifying constraints
 |SI no. |Constraints|
@@ -62,6 +62,6 @@ The gem sorting machine should be automatic and portable. Should not occupy much
 
 ## Problem Definition 1.1.3:
 
- The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long i.e, minimum of 6 hours. Should be ready within 60 days time period. After sensing the gem it Should give a count whenever a gems falls into the container and when the container is full there should be an indication.
+ The gem sorting machine should be semi-automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long i.e, minimum of 6 hours. Should be ready within 60 days time period. After sensing the gem it Should give a count whenever a gems falls into the container and when the container is full there should be an indication.
 
 
