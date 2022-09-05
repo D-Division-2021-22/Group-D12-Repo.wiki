@@ -47,7 +47,7 @@ The gem sorting machine should be semi-automatic and portable. Should not occupy
 
 ## Problem Definition 1.1.2: 
 
-The gem sorting machine should be automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long ie, minimum of 6 hours. Should be ready within 60 days time period.
+The gem sorting machine should be semi-automatic and portable. Should not occupy much space and be user friendly. It should not occupy more than 2 cubic feet of space and should be light weight i.e, less than 4 kg. Should be able to work for long ie, minimum of 6 hours. Should be ready within 60 days time period.
 
 ## 1.5 Establish Functions
 |SI no.|Functions|
