@@ -19,8 +19,8 @@
 |4|Sorting the gems|<img src="https://user-images.githubusercontent.com/105410077/171435494-d14bf51a-bce2-464f-bf65-b0b1ac24e826.jpeg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171435681-16398407-84ec-4626-9d2d-0c1ae65fe346.jpeg" height=100 width=120>|<img src="https://user-images.githubusercontent.com/105410077/171435898-9f195361-f051-48b6-9576-cbe41898a8ce.jpeg" height=100 width=120>|
 
 ## Activity-3 Function Tree
+![WhatsApp Image 2022-09-05 at 10 03 20 AM](https://user-images.githubusercontent.com/105446551/188361220-f783dcda-2ef2-49ed-a666-0239c00d2c36.jpeg)
 
-<img src="https://user-images.githubusercontent.com/105410077/172407883-246d8a7a-153c-455d-bb51-d0ee81991b43.jpeg" height=400 width=700>
 
 ## Concept Generation
 
